@@ -1,0 +1,356 @@
+{
+ "3": {
+  "n": 3521,
+  "ocr": {
+   "aceito": 3513,
+   "rejeitado_confianca": 8
+  },
+  "px_max_orig": 376,
+  "px_max_rev": 358,
+  "p99_rev": 356.0,
+  "freio_on_orig": 354,
+  "espurios_orig": 29,
+  "perdidos_orig": 0,
+  "freio_on_rev": 319,
+  "concord_presenca": 99.01,
+  "prec_orig_vs_rev": 90.1,
+  "mediana_plena_orig": 85.9,
+  "mediana_plena_rev": 99.2,
+  "acel_on": 2600,
+  "sobrep": 0.0,
+  "vmax": 248,
+  "vmin": 44,
+  "dv_max": 5,
+  "dist": 4554.57,
+  "erro_m": -8.43,
+  "erro_pct": -0.185,
+  "tempo_hud": 117.386,
+  "tempo_video": 117.367,
+  "dif_ms": -19.0,
+  "dif_q": -0.6,
+  "dist_aj": 4555.86,
+  "erro_aj_pct": -0.156,
+  "onsets_rev": [
+   [
+    284,
+    602.0
+   ],
+   [
+    770,
+    1215.0
+   ],
+   [
+    833,
+    1314.0
+   ],
+   [
+    996,
+    1531.0
+   ],
+   [
+    1288,
+    1931.0
+   ],
+   [
+    1845,
+    2710.0
+   ],
+   [
+    2345,
+    3119.0
+   ],
+   [
+    2602,
+    3352.0
+   ],
+   [
+    2887,
+    3607.0
+   ]
+  ],
+  "onset_orig_minus_rev_q": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "4": {
+  "n": 3557,
+  "ocr": {
+   "aceito": 3549,
+   "rejeitado_confianca": 8
+  },
+  "px_max_orig": 409,
+  "px_max_rev": 360,
+  "p99_rev": 356.0,
+  "freio_on_orig": 410,
+  "espurios_orig": 38,
+  "perdidos_orig": 4,
+  "freio_on_rev": 376,
+  "concord_presenca": 98.82,
+  "prec_orig_vs_rev": 90.7,
+  "mediana_plena_orig": 79.0,
+  "mediana_plena_rev": 98.6,
+  "acel_on": 2518,
+  "sobrep": 0.03,
+  "vmax": 262,
+  "vmin": 12,
+  "dv_max": 5,
+  "dist": 4580.18,
+  "erro_m": 17.18,
+  "erro_pct": 0.376,
+  "tempo_hud": 118.51,
+  "tempo_video": 118.567,
+  "dif_ms": 57.0,
+  "dif_q": 1.7,
+  "dist_aj": 4576.46,
+  "erro_aj_pct": 0.295,
+  "onsets_rev": [
+   [
+    260,
+    607.0
+   ],
+   [
+    716,
+    1211.0
+   ],
+   [
+    789,
+    1315.0
+   ],
+   [
+    1210,
+    1916.0
+   ],
+   [
+    1279,
+    1996.0
+   ],
+   [
+    1857,
+    2706.0
+   ],
+   [
+    1912,
+    2791.0
+   ],
+   [
+    2332,
+    3105.0
+   ],
+   [
+    2564,
+    3348.0
+   ],
+   [
+    2586,
+    3376.0
+   ],
+   [
+    2679,
+    3457.0
+   ],
+   [
+    2709,
+    3477.0
+   ],
+   [
+    2909,
+    3639.0
+   ]
+  ],
+  "onset_orig_minus_rev_q": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "6": {
+  "n": 3388,
+  "ocr": {
+   "aceito": 3382,
+   "rejeitado_confianca": 6
+  },
+  "px_max_orig": 355,
+  "px_max_rev": 357,
+  "p99_rev": 355.0,
+  "freio_on_orig": 402,
+  "espurios_orig": 116,
+  "perdidos_orig": 0,
+  "freio_on_rev": 286,
+  "concord_presenca": 96.58,
+  "prec_orig_vs_rev": 71.1,
+  "mediana_plena_orig": 90.4,
+  "mediana_plena_rev": 98.0,
+  "acel_on": 2430,
+  "sobrep": 0.03,
+  "vmax": 260,
+  "vmin": 65,
+  "dv_max": 6,
+  "dist": 4576.74,
+  "erro_m": 13.74,
+  "erro_pct": 0.301,
+  "tempo_hud": 112.917,
+  "tempo_video": 112.933,
+  "dif_ms": 16.0,
+  "dif_q": 0.5,
+  "dist_aj": 4575.67,
+  "erro_aj_pct": 0.278,
+  "onsets_rev": [
+   [
+    249,
+    576.0
+   ],
+   [
+    399,
+    757.0
+   ],
+   [
+    775,
+    1227.0
+   ],
+   [
+    1017,
+    1580.0
+   ],
+   [
+    1241,
+    1920.0
+   ],
+   [
+    1298,
+    1993.0
+   ],
+   [
+    1778,
+    2718.0
+   ],
+   [
+    2222,
+    3106.0
+   ],
+   [
+    2238,
+    3124.0
+   ],
+   [
+    2536,
+    3406.0
+   ],
+   [
+    2738,
+    3601.0
+   ]
+  ],
+  "onset_orig_minus_rev_q": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "9": {
+  "n": 3304,
+  "ocr": {
+   "aceito": 3296,
+   "rejeitado_confianca": 8
+  },
+  "px_max_orig": 395,
+  "px_max_rev": 359,
+  "p99_rev": 355.0,
+  "freio_on_orig": 417,
+  "espurios_orig": 39,
+  "perdidos_orig": 3,
+  "freio_on_rev": 381,
+  "concord_presenca": 98.73,
+  "prec_orig_vs_rev": 90.6,
+  "mediana_plena_orig": 81.3,
+  "mediana_plena_rev": 98.9,
+  "acel_on": 2434,
+  "sobrep": 0.06,
+  "vmax": 260,
+  "vmin": 57,
+  "dv_max": 4,
+  "dist": 4550.55,
+  "erro_m": -12.45,
+  "erro_pct": -0.273,
+  "tempo_hud": 110.075,
+  "tempo_video": 110.133,
+  "dif_ms": 58.0,
+  "dif_q": 1.8,
+  "dist_aj": 4546.67,
+  "erro_aj_pct": -0.358,
+  "onsets_rev": [
+   [
+    258,
+    599.0
+   ],
+   [
+    720,
+    1215.0
+   ],
+   [
+    1121,
+    1798.0
+   ],
+   [
+    1217,
+    1927.0
+   ],
+   [
+    1749,
+    2708.0
+   ],
+   [
+    2125,
+    3046.0
+   ],
+   [
+    2370,
+    3300.0
+   ],
+   [
+    2634,
+    3566.0
+   ],
+   [
+    2688,
+    3626.0
+   ]
+  ],
+  "onset_orig_minus_rev_q": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   null
+  ]
+ }
+}

@@ -24,7 +24,14 @@ O `leitor.py` revisado foi executado no vídeo inteiro com a separação automá
 | `dados/inicio_frenagem.csv` | Primeiro quadro com preenchimento rosa visível em cada uma das 13 zonas de frenagem (5 na volta 6 e 8 na volta 9), por inspeção quadro a quadro. |
 | `dados/leituras_cronometro_gfn.csv` | Leituras do cronômetro a cada 5 quadros no vídeo inteiro, usadas no teste do detector de voltas. |
 | `busca/` | Registro da busca bibliográfica de 16/11/2026. |
+| `saidas_ferramenta/volta_03.csv`, `volta_04.csv` | Saída do `leitor.py` revisado para as voltas 3 e 4, da mesma execução sobre o vídeo inteiro; voltas válidas não usadas na calibração do recorte nem na anotação (teste nas voltas independentes). |
+| `dados/serie_volta_03_roi_original.csv`, `..._04_...` | Pixels rosa no recorte do freio da primeira versão nos quadros das voltas 3 e 4 (`python avaliacao/gerar_roi_original.py VIDEO leitor.py 3 4`). |
+| `verificar_voltas3e4.py` → `resultados_voltas3e4.json` | Verificações objetivas, sem anotação, das voltas 3, 4, 6 e 9: distância e erro em relação a 4.563 m, duração no vídeo menos tempo no HUD, OCR, percentil 99 e mediana dos quadros plenos do freio, inícios de frenagem detectados e comparação com o recorte da primeira versão (requer pandas e numpy). |
 | `avaliar.py` | Matriz de confusão, acurácia, precisão, revocação e F1 da presença das barras; erro em quadros plenos; acerto da velocidade; IC 95% de Wilson e de Clopper–Pearson; desacordos de três estados; contaminação do recorte original; normalização; distância; início das frenagens; indicadores do traçado. |
+
+## Voltas independentes (3 e 4)
+
+As voltas 3 e 4 não entraram no ajuste do recorte do freio nem na anotação. Nelas só há verificações objetivas (`verificar_voltas3e4.py`); as métricas que dependem de anotação não foram obtidas, porque o autor ainda não anotou essas voltas. A chave do kit de anotação cega dessas voltas (estratos e janelas de frenagem) não é publicada, para não comprometer uma anotação futura.
 
 ## Protocolo
 
